@@ -1,12 +1,11 @@
-import './styles/App.css'
+import "./styles/App.css";
 
 function App() {
-
   return (
     <>
-      <p>Blank</p>
+      <h1 className="text-3xl font-bold underline">Blank</h1>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
